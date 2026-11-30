@@ -17,11 +17,11 @@
                 "id": 26898879,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-28T17:38:19Z",
+                "last_commit": "2026-11-29T17:57:30Z",
                 "open_issues": 172,
                 "owner": "awesomedata",
                 "repo": "awesome-public-datasets",
-                "stars": 80549,
+                "stars": 80572,
                 "topics": [
                   "aaron-swartz",
                   "awesome-public-datasets",
@@ -44,10 +44,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T18:41:27Z",
-                "open_issues": 41,
+                "open_issues": 43,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74936,
+                "stars": 74942,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:29:57.666Z"
@@ -68,7 +68,7 @@
                 "open_issues": 67,
                 "owner": "prakhar1989",
                 "repo": "awesome-courses",
-                "stars": 73248,
+                "stars": 73267,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -94,7 +94,7 @@
                 "open_issues": 228,
                 "owner": "jakevdp",
                 "repo": "PythonDataScienceHandbook",
-                "stars": 50528,
+                "stars": 50533,
                 "topics": [
                   "jupyter-notebook",
                   "matplotlib",
@@ -119,10 +119,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-11-27T07:24:12Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "academic",
                 "repo": "awesome-datascience",
-                "stars": 30379,
+                "stars": 30384,
                 "topics": [
                   "analytics",
                   "awesome-list",
@@ -195,7 +195,7 @@
                 "open_issues": 90,
                 "owner": "ChristosChristofidis",
                 "repo": "awesome-deep-learning",
-                "stars": 29243,
+                "stars": 29246,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -226,7 +226,7 @@
                 "open_issues": 13,
                 "owner": "ujjwalkarn",
                 "repo": "DataSciencePython",
-                "stars": 5838,
+                "stars": 5839,
                 "topics": [
                   "data-science",
                   "data-scientists",
@@ -331,7 +331,7 @@
                 "open_issues": 9,
                 "owner": "siboehm",
                 "repo": "awesome-learn-datascience",
-                "stars": 803,
+                "stars": 804,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -462,7 +462,7 @@
                 "open_issues": 42,
                 "owner": "datasciencemasters",
                 "repo": "go",
-                "stars": 26422,
+                "stars": 26423,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:29:57.666Z"
@@ -525,10 +525,10 @@
                 "language": "Python",
                 "license": "CC-BY-4.0",
                 "last_commit": "2026-11-27T01:01:33Z",
-                "open_issues": 125,
+                "open_issues": 138,
                 "owner": "EbookFoundation",
                 "repo": "free-programming-books",
-                "stars": 402439,
+                "stars": 402505,
                 "topics": [
                   "books",
                   "education",
@@ -555,7 +555,7 @@
                 "open_issues": 51,
                 "owner": "jupyter",
                 "repo": "jupyter",
-                "stars": 15357,
+                "stars": 15360,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:29:57.666Z"
@@ -603,7 +603,7 @@
                 "open_issues": 9,
                 "owner": "junnplus",
                 "repo": "awesome-python-books",
-                "stars": 4321,
+                "stars": 4323,
                 "topics": [
                   "book",
                   "learning-python",
@@ -773,7 +773,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:36:43.429Z",
+    "last_updated": "2026-11-30T10:45:37.215Z",
     "original_repository_info": {
       "archived": false,
       "description": "The essential Python list",
